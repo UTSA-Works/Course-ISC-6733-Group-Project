@@ -1,11 +1,12 @@
 Balance score = clean F1 minus the average F1 drop on mild noise, strong noise, mild blur, and strong blur. A higher score means the run still finds pneumonia on clean X-rays and does not fall as far when the image is degraded.
 
-Small CNN, augmented: clean F1 0.905, average F1 drop 0.002, balance score 0.902.
-Small CNN, clean: clean F1 0.900, average F1 drop 0.020, balance score 0.880.
-ResNet18, augmented: clean F1 0.909, average F1 drop 0.039, balance score 0.870.
-ResNet18, clean: clean F1 0.913, average F1 drop 0.095, balance score 0.818.
+Small CNN, augmented: clean F1 0.889, average F1 drop -0.004, balance score 0.893.
+ResNet18, augmented: clean F1 0.899, average F1 drop 0.007, balance score 0.891.
+Small CNN, clean: clean F1 0.883, average F1 drop -0.003, balance score 0.886.
+ResNet18, clean: clean F1 0.923, average F1 drop 0.079, balance score 0.844.
 
-The run that best balances detection and robustness is Small CNN, augmented. On clean test images its F1 is 0.905 (precision 0.864, recall 0.949, accuracy 0.875). Across the four degraded tests, its F1 drops by 0.002 on average.
+The run that best balances detection and robustness is Small CNN, augmented. On clean test images its F1 is 0.889 (precision 0.834, recall 0.951, accuracy 0.851). Across the four degraded tests, its F1 drops by -0.004 on average.
+ResNet18, augmented is close, with balance score 0.891.
 
-For the Small CNN, augmented training changed clean F1 from 0.900 to 0.905, and changed the average F1 drop from 0.020 to 0.002.
-For the ResNet18, augmented training changed clean F1 from 0.913 to 0.909, and changed the average F1 drop from 0.095 to 0.039.
+For the Small CNN, augmented training changed clean F1 from 0.883 to 0.889, and changed the average F1 drop from -0.003 to -0.004.
+For the ResNet18, augmented training changed clean F1 from 0.923 to 0.899, and changed the average F1 drop from 0.079 to 0.007.
